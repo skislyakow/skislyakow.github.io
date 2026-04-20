@@ -12,5 +12,10 @@
     <p> Ya krutoy specialist !</p>
 </div>
 
+<div>
+### 📈 GitHub Activity Graph:
+![Anurag's GitHub activity graph](https://activity-graph.herokuapp.com/graph?skislyakow
+</div>
+
 </body>
 </html>
